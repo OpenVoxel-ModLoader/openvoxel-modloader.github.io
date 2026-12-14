@@ -71,12 +71,12 @@
   "home.betaBanner.title": "Prueba la {{v}}",
   "home.betaBanner.text": "Pre-release para pruebas, cliente y servidor. Puede tener bugs; la descarga por defecto sigue siendo la estable.",
   "home.betaBanner.items": [
-    "Los bloques ModLoader son bloques de verdad y se sincronizan en servidores",
-    "Pantalla de muerte y causas reales",
-    "Permisos de servidor, /op, /gamemode para ops",
-    "Tab list configurable",
-    "Pick block como en Minecraft",
-    "Errores de conexión explicados"
+    "Funciona en 0.0.8-Debug",
+    "Los ítems de mods son ítems reales del juego: ya no desaparecen ni se duplican",
+    "Inventario (I), crafteo (C), cofres y camas a través del servidor",
+    "Los mods de servidor también funcionan en un jugador",
+    "El servidor suelta el loot de bloques y mobs",
+    "Nuevo servidor dedicado para 0.0.8-Debug y una API de plugins más grande"
   ],
   "home.betaBanner.cta": "Descargar beta",
   "home.betaBanner.notes": "Ver los cambios",
@@ -270,5 +270,19 @@
   ],
   "content.javadocClient": "API de mods de cliente",
   "content.javadocServer": "API de plugins de servidor",
-  "footer.nativeBlocks": "Bloques nativos"
+  "footer.nativeBlocks": "Bloques nativos",
+  "download.server.stepsBoot.windows": [
+    "Descomprime ModLoader-Server donde quieras (dentro de la carpeta del launcher encuentra el juego solo)",
+    "Si no, copia openvoxel-0.0.8-Debug.jar del launcher (Game\\versions\\0.0.8-Debug) a server\\openvoxel.jar",
+    "Pon los plugins en mods\\",
+    "Haz doble clic en start.bat y escribe help en la consola"
+  ],
+  "download.server.stepsBoot.linux": [
+    "Descomprime ModLoader-Server donde quieras",
+    "Copia openvoxel-0.0.8-Debug.jar del launcher (Game/versions/0.0.8-Debug) a server/openvoxel.jar",
+    "Pon los plugins en mods/",
+    "Ejecuta ./start.sh y escribe help en la consola"
+  ],
+  "download.server.contentsBoot": "El jar del servidor (arranque + plugin núcleo), start.bat / start.ps1 / start.sh, server.properties.yml y las carpetas mods, plugins, server y logs. Ejecuta el servidor del propio juego con el jar del juego sin modificar.",
+  "download.client.contentsBoot": "El jar del loader, launch.bat / launch.ps1 / launch.sh y la carpeta instance: mods, config, lang, resourcepacks, sounds, music, plugins y server (el núcleo del servidor ModLoader que usan los mundos de un jugador)."
 }

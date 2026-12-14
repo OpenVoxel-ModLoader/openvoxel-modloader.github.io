@@ -6,11 +6,26 @@ order: 9
 
 # Changelog
 
-## Next — in development
+## 1.2.0-pre1 — 2026-12-14 (client + server, beta)
+
+Downloads: [client ZIP](https://github.com/OpenVoxel-ModLoader/ModLoader-Client/releases/download/v1.2.0-pre1/ModLoader-Client-v1.2.0-pre1-vgame-0.0.8.zip) · [server ZIP](https://github.com/OpenVoxel-ModLoader/ModLoader-Server/releases/download/v1.2.0-pre1/ModLoader-Server-v1.2.0-pre1-vgame-0.0.8-Debug.zip). For game **0.0.8-Debug**. Update the client and the server together.
 
 **Client**
-- **Allow cheats** per singleplayer world, like Minecraft: with cheats off, `/give` and game mode changes are blocked. Toggle it in the pause menu (Esc); it is saved in the world folder and starts off.
+- Works on 0.0.8-Debug and uses the game's **native inventory**: no more parallel ModLoader inventory, so items no longer vanish, duplicate or desync with the server.
+- New inventory screen (**I**) on the native inventory: click, right click, shift click, **Q** to drop (Ctrl+Q the whole stack), number keys to swap with the hotbar. It replaces the game's inventory screen, which turns the window grey on 0.0.8-Debug.
+- **Crafting** through the server: **C** opens 2x2 recipes anywhere, a crafting table shows all of them. Craftable recipes first; click crafts 1, right click 8, shift all.
+- Crafting tables, chests (native container window, saved with the world) and beds are placed and used through the server.
+- **Server mods run in singleplayer**: the integrated server loads the ModLoader server core from `instance/server` and the plugins in `instance/plugins`.
+- Shows the server's titles, action bar and sidebar, and completes server commands with Tab.
+- Mob loot is dropped by the server.
+- **Allow cheats** per singleplayer world (pause menu), saved in the world folder.
+- For developers: `-Dml.autostart=<world>` and `-Dml.autorun="/cmd1;/cmd2"`.
 
+**Server**
+- Built for 0.0.8-Debug: runs the game's own server with the unmodified game jar.
+- Mod items are registered as **native items** (`ModItems`), synced to every client with their textures; `placesBlock(...)` makes an item place a ModLoader block.
+- Block loot: ores need a pickaxe and drop their resource, grass drops dirt, leaves sometimes drop apples; nothing drops in creative.
+- `/clear [player] [item]`, recipes and crafting validated by the server, the singleplayer host is OP.
 ## 1.1.0-pre3 — 2026-10-18 (client + server, beta)
 
 Downloads: [client ZIP](https://github.com/OpenVoxel-ModLoader/ModLoader-Client/releases/download/v1.1.0-pre3/ModLoader-Client-v1.1.0-pre3-vgame-0.0.8.zip) · [server ZIP](https://github.com/OpenVoxel-ModLoader/ModLoader-Server/releases/download/v1.1.0-pre3/ModLoader-Server-v1.1.0-pre3-vgame-0.0.8.zip). Mods with native blocks must be installed on the server too (`mods/`, with the agent in `agent/`).

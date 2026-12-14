@@ -71,12 +71,12 @@
   "home.betaBanner.title": "Try {{v}}",
   "home.betaBanner.text": "Pre-release for testing, client and server. It can have bugs; the stable download stays the default.",
   "home.betaBanner.items": [
-    "ModLoader blocks render as real blocks and sync on servers",
-    "Death screen, real death causes",
-    "Server permissions, /op, /gamemode for ops",
-    "Configurable tab list",
-    "Minecraft-style pick block",
-    "Clearer connection errors"
+    "Works on 0.0.8-Debug",
+    "Mod items are real game items: no more vanishing or duplicated items",
+    "Inventory (I), crafting (C), chests and beds through the server",
+    "Server mods run in singleplayer too",
+    "Block and mob loot dropped by the server",
+    "New dedicated server for 0.0.8-Debug and a bigger plugin API"
   ],
   "home.betaBanner.cta": "Download beta",
   "home.betaBanner.notes": "Read the changelog",
@@ -270,5 +270,19 @@
   ],
   "content.javadocClient": "Client mod API",
   "content.javadocServer": "Server plugin API",
-  "footer.nativeBlocks": "Native blocks"
+  "footer.nativeBlocks": "Native blocks",
+  "download.server.stepsBoot.windows": [
+    "Unzip ModLoader-Server anywhere (inside the launcher folder the game is found automatically)",
+    "Otherwise copy openvoxel-0.0.8-Debug.jar from the launcher (Game\\versions\\0.0.8-Debug) to server\\openvoxel.jar",
+    "Put plugins in mods\\",
+    "Double-click start.bat and type help in the console"
+  ],
+  "download.server.stepsBoot.linux": [
+    "Unzip ModLoader-Server anywhere",
+    "Copy openvoxel-0.0.8-Debug.jar from the launcher (Game/versions/0.0.8-Debug) to server/openvoxel.jar",
+    "Put plugins in mods/",
+    "Run ./start.sh and type help in the console"
+  ],
+  "download.server.contentsBoot": "The server jar (boot + core plugin), start.bat / start.ps1 / start.sh, server.properties.yml and the mods, plugins, server and logs folders. It runs the game's own server with the unmodified game jar.",
+  "download.client.contentsBoot": "The loader jar, launch.bat / launch.ps1 / launch.sh, and the instance folder: mods, config, lang, resourcepacks, sounds, music, plugins and server (the ModLoader server core used in singleplayer worlds)."
 }

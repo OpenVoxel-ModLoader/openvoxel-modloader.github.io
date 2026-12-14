@@ -6,11 +6,26 @@ order: 9
 
 # Historial de cambios
 
-## Próxima — en desarrollo
+## 1.2.0-pre1 — 2026-12-14 (cliente + servidor, beta)
+
+Descargas: [ZIP del cliente](https://github.com/OpenVoxel-ModLoader/ModLoader-Client/releases/download/v1.2.0-pre1/ModLoader-Client-v1.2.0-pre1-vgame-0.0.8.zip) · [ZIP del servidor](https://github.com/OpenVoxel-ModLoader/ModLoader-Server/releases/download/v1.2.0-pre1/ModLoader-Server-v1.2.0-pre1-vgame-0.0.8-Debug.zip). Para el juego **0.0.8-Debug**. Actualiza el cliente y el servidor a la vez.
 
 **Cliente**
-- **Permitir trucos** por mundo de un jugador, como en Minecraft: con los trucos desactivados, `/give` y los cambios de modo de juego están bloqueados. Se cambia en el menú de pausa (Esc); se guarda en la carpeta del mundo y empieza desactivado.
+- Funciona en 0.0.8-Debug y usa el **inventario nativo** del juego: ya no hay un inventario paralelo del ModLoader, así que los ítems no desaparecen, no se duplican ni se desincronizan con el servidor.
+- Nueva pantalla de inventario (**I**) sobre el inventario nativo: clic, clic derecho, mayús + clic, **Q** para soltar (Ctrl+Q toda la pila) y teclas numéricas para cambiar con la barra rápida. Sustituye a la pantalla del juego, que en 0.0.8-Debug deja la ventana gris.
+- **Crafteo** a través del servidor: **C** abre las recetas 2x2 en cualquier sitio y la mesa de crafteo las muestra todas. Primero las que puedes hacer; clic craftea 1, clic derecho 8, mayús todas.
+- Las mesas de crafteo, los cofres (ventana de contenedor nativa, guardada con el mundo) y las camas se colocan y usan a través del servidor.
+- **Los mods de servidor funcionan en un jugador**: el servidor integrado carga el núcleo del servidor ModLoader desde `instance/server` y los plugins de `instance/plugins`.
+- Muestra los títulos, la action bar y el sidebar del servidor, y autocompleta sus comandos con Tab.
+- El servidor suelta el loot de los mobs.
+- **Permitir trucos** por mundo de un jugador (menú de pausa), guardado en la carpeta del mundo.
+- Para desarrolladores: `-Dml.autostart=<mundo>` y `-Dml.autorun="/cmd1;/cmd2"`.
 
+**Servidor**
+- Hecho para 0.0.8-Debug: ejecuta el servidor del propio juego con el jar del juego sin modificar.
+- Los ítems de mods se registran como **ítems nativos** (`ModItems`) y se sincronizan con cada cliente junto con sus texturas; `placesBlock(...)` hace que un ítem coloque un bloque del ModLoader.
+- Loot de bloques: los minerales necesitan pico y sueltan su recurso, la hierba suelta tierra y las hojas a veces sueltan manzanas; en creativo no se suelta nada.
+- `/clear [jugador] [ítem]`, recetas y crafteo validados por el servidor; el anfitrión de un jugador es OP.
 ## 1.1.0-pre3 — 2026-10-18 (cliente + servidor, beta)
 
 Descargas: [ZIP cliente](https://github.com/OpenVoxel-ModLoader/ModLoader-Client/releases/download/v1.1.0-pre3/ModLoader-Client-v1.1.0-pre3-vgame-0.0.8.zip) · [ZIP servidor](https://github.com/OpenVoxel-ModLoader/ModLoader-Server/releases/download/v1.1.0-pre3/ModLoader-Server-v1.1.0-pre3-vgame-0.0.8.zip). Los mods con bloques nativos deben instalarse también en el servidor (`mods/`, con el agente en `agent/`).

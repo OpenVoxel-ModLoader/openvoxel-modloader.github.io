@@ -1,1 +1,1 @@
-packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html","k":"18"},{"l":"com.happyuky7.openvoxelmoding.server.permissions"}];updateSearchResults();
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html","k":"18"},{"l":"com.happyuky7.openvoxelmoding.server.api"},{"l":"com.happyuky7.openvoxelmoding.server.permissions"}];updateSearchResults();

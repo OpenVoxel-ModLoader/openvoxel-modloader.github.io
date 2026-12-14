@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { IconDownload, IconPlay, IconServer } from '../components/Icons';
-import { SITE } from '../site';
+import { SITE, fileName } from '../site';
 
 type Channel = 'stable' | 'beta';
 type Os = 'windows' | 'linux';
@@ -37,21 +37,21 @@ export default function Download() {
         <article className="dl-card">
           <div className="dl-head"><IconPlay size={28} /><div><h2>{t('download.client.title')}</h2><span className="muted small">ModLoader {rel.version} · OpenVoxel {SITE.game}</span></div></div>
           <p>{t('download.client.text')}</p>
-          <a className="button big-btn block" href={rel.client.zip}><IconDownload size={20} /> {t('download.zip')}<small>ModLoader-Client-v{rel.version}-vgame-{SITE.game}.zip</small></a>
+          <a className="button big-btn block" href={rel.client.zip}><IconDownload size={20} /> {t('download.zip')}<small>{fileName(rel.client.zip)}</small></a>
           <a className="muted small" href={rel.client.jar}>{t('download.jarOnly')}</a>
           <h3>{t('download.install')}</h3>
           <ol className="steps">{list(`download.client.steps.${os}`).map((s) => <li key={s}><span>{s}</span></li>)}</ol>
-          <details><summary>{t('download.contents')}</summary><p className="muted small">{t('download.client.contents')}</p></details>
+          <details><summary>{t('download.contents')}</summary><p className="muted small">{t(rel.bootServer ? 'download.client.contentsBoot' : 'download.client.contents')}</p></details>
         </article>
 
         <article className="dl-card">
           <div className="dl-head"><IconServer size={28} /><div><h2>{t('download.server.title')}</h2><span className="muted small">ModLoader {srv.version} · {t('download.server.official')}</span></div></div>
           <p>{t('download.server.text')}</p>
-          <a className="button big-btn block" href={srv.server.zip}><IconDownload size={20} /> {t('download.zip')}<small>ModLoader-Server-v{srv.version}-vgame-{SITE.game}.zip</small></a>
+          <a className="button big-btn block" href={srv.server.zip}><IconDownload size={20} /> {t('download.zip')}<small>{fileName(srv.server.zip)}</small></a>
           <a className="muted small" href={srv.server.jar}>{t('download.jarOnly')}</a>
           <h3>{t('download.install')}</h3>
-          <ol className="steps">{list(`download.server.steps.${os}`).map((s) => <li key={s}><span>{s}</span></li>)}</ol>
-          <details><summary>{t('download.contents')}</summary><p className="muted small">{t('download.server.contents')}</p></details>
+          <ol className="steps">{list(`download.server.${srv.bootServer ? 'stepsBoot' : 'steps'}.${os}`).map((s) => <li key={s}><span>{s}</span></li>)}</ol>
+          <details><summary>{t('download.contents')}</summary><p className="muted small">{t(srv.bootServer ? 'download.server.contentsBoot' : 'download.server.contents')}</p></details>
         </article>
       </div>
 
