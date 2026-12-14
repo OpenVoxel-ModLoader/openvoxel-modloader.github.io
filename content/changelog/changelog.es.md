@@ -6,6 +6,15 @@ order: 9
 
 # Historial de cambios
 
+## 1.2.1 — 2026-12-14 (cliente + servidor, estable)
+
+Descargas: [ZIP del cliente](https://github.com/OpenVoxel-ModLoader/ModLoader-Client/releases/download/v1.2.1/ModLoader-Client-v1.2.1-vgame-0.0.8.zip) · [ZIP del servidor](https://github.com/OpenVoxel-ModLoader/ModLoader-Server/releases/download/v1.2.1/ModLoader-Server-v1.2.1-vgame-0.0.8-Debug.zip). Para la **0.0.8-Debug publicada el 2026-12-14** (la que bajan ahora los launchers). El juego se actualizó con el mismo nombre de versión y la 1.2.0 solo funciona con la de octubre.
+
+- El terreno vuelve a verse con el juego nuevo (guarda los chunks en un formato empaquetado nuevo).
+- Los bloques del ModLoader (mesa de crafteo, cofre, cama...) ya no salen negros.
+- El juego movió su API de plugins a `net.openvoxel.server.api`: ModLoader-Server y los mods de servidor en un jugador están actualizados. **Recompila tus plugins de servidor** contra el jar nuevo del juego.
+- `-Dml.autojoin=<host>[:puerto]` entra a un servidor al arrancar, para probar mods.
+
 ## 1.2.0 — 2026-12-14 (cliente + servidor, estable)
 
 Descargas: [ZIP del cliente](https://github.com/OpenVoxel-ModLoader/ModLoader-Client/releases/download/v1.2.0/ModLoader-Client-v1.2.0-vgame-0.0.8.zip) · [ZIP del servidor](https://github.com/OpenVoxel-ModLoader/ModLoader-Server/releases/download/v1.2.0/ModLoader-Server-v1.2.0-vgame-0.0.8-Debug.zip). Para el juego **0.0.8-Debug**. Todo lo de 1.2.0-pre1 (abajo), y además:

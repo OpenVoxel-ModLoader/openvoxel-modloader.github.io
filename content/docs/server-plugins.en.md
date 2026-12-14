@@ -7,7 +7,7 @@ order: 5
 # Server plugins
 
 Server-side code is a **plugin** for the official dedicated server (`openvoxel-server-0.0.8-SNAPSHOT.jar`),
-using its built-in API `net.openvoxel.server.plugin.*`. ModLoader-Server adds the console and utility
+using its built-in API `net.openvoxel.server.api.*`. ModLoader-Server adds the console and utility
 commands as one such plugin; your plugins go into `ModLoader-Server/mods/` and are copied to `plugins/`
 on start. Plugins work with vanilla clients (no client mod needed).
 
@@ -54,9 +54,10 @@ VoxelServer.getCommandManager().register("hello", "says hi", (player, args) -> {
 }, this);
 ```
 
-`describeAll()` lists `/name - description`; `dispatch(player, "/line")` runs a line programmatically
-(this is how the console works — a synthetic `Player("CONSOLE", "console", "127.0.0.1")` whose
-`messageSink` prints to stdout).
+`describeAll()` lists `/name - description`. To run a line programmatically, cast to the game's
+`net.openvoxel.server.CommandManagerImpl` and call `dispatch(player, "/line")` (since the 2026-12-14 build
+`CommandManager` is an interface; the ModLoader console is a `Player` implementation, `ConsolePlayer`, whose
+messages go to stdout).
 
 ## `Player`
 

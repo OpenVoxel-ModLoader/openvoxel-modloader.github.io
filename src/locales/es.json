@@ -286,6 +286,6 @@
   "download.client.contentsBoot": "El jar del loader, launch.bat / launch.ps1 / launch.sh y la carpeta instance: mods, config, lang, resourcepacks, sounds, music, plugins y server (el núcleo del servidor ModLoader que usan los mundos de un jugador).",
   "home.newBanner.badge": "Nuevo",
   "home.newBanner.title": "Ya está aquí ModLoader {{v}}",
-  "home.newBanner.text": "Versión estable para el juego 0.0.8-Debug, cliente y servidor. Actualiza los dos a la vez.",
+  "home.newBanner.text": "Versión estable para la 0.0.8-Debug del 14 de diciembre (el juego se actualizó con el mismo nombre). Cliente y servidor: actualiza los dos a la vez.",
   "home.newBanner.cta": "Descargar {{v}}"
 }

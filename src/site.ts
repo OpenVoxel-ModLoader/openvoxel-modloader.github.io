@@ -16,7 +16,7 @@ function server(version: string, tag?: string, game: string = GAME) {
 export const fileName = (url: string) => url.substring(url.lastIndexOf('/') + 1);
 
 /** Stable links go through GitHub's "latest release", so they keep working until the file names change. */
-const stable = { version: '1.2.0', client: client('1.2.0'), server: server('1.2.0', undefined, '0.0.8-Debug'), notes: `${ORG}/ModLoader-Client/releases/tag/v1.2.0`, bootServer: true };
+const stable = { version: '1.2.1', client: client('1.2.1'), server: server('1.2.1', undefined, '0.0.8-Debug'), notes: `${ORG}/ModLoader-Client/releases/tag/v1.2.1`, bootServer: true };
 export type Release = typeof stable;
 
 export const SITE = {

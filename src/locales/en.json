@@ -286,6 +286,6 @@
   "download.client.contentsBoot": "The loader jar, launch.bat / launch.ps1 / launch.sh, and the instance folder: mods, config, lang, resourcepacks, sounds, music, plugins and server (the ModLoader server core used in singleplayer worlds).",
   "home.newBanner.badge": "New",
   "home.newBanner.title": "ModLoader {{v}} is out",
-  "home.newBanner.text": "Stable release for game 0.0.8-Debug, client and server. Update both together.",
+  "home.newBanner.text": "Stable release for the 0.0.8-Debug build of December 14 (the game was updated under the same name). Client and server, update both together.",
   "home.newBanner.cta": "Download {{v}}"
 }

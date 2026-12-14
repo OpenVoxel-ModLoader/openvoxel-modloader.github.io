@@ -6,6 +6,15 @@ order: 9
 
 # Changelog
 
+## 1.2.1 — 2026-12-14 (client + server, stable)
+
+Downloads: [client ZIP](https://github.com/OpenVoxel-ModLoader/ModLoader-Client/releases/download/v1.2.1/ModLoader-Client-v1.2.1-vgame-0.0.8.zip) · [server ZIP](https://github.com/OpenVoxel-ModLoader/ModLoader-Server/releases/download/v1.2.1/ModLoader-Server-v1.2.1-vgame-0.0.8-Debug.zip). For the **0.0.8-Debug build published on 2026-12-14** (the one launchers download now). The game was updated under the same version name, and 1.2.0 only works with the October build.
+
+- Terrain is visible again with the new game build (it stores chunks in a new packed format).
+- ModLoader blocks (crafting table, chest, bed...) no longer show up black.
+- The game moved its plugin API to `net.openvoxel.server.api`: ModLoader-Server and singleplayer server mods are updated. **Recompile your server plugins** against the new game jar.
+- `-Dml.autojoin=<host>[:port]` joins a server at launch, for testing mods.
+
 ## 1.2.0 — 2026-12-14 (client + server, stable)
 
 Downloads: [client ZIP](https://github.com/OpenVoxel-ModLoader/ModLoader-Client/releases/download/v1.2.0/ModLoader-Client-v1.2.0-vgame-0.0.8.zip) · [server ZIP](https://github.com/OpenVoxel-ModLoader/ModLoader-Server/releases/download/v1.2.0/ModLoader-Server-v1.2.0-vgame-0.0.8-Debug.zip). For game **0.0.8-Debug**. Everything in 1.2.0-pre1 (below), plus:

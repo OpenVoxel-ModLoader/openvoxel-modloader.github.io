@@ -32,10 +32,10 @@ description: /spawn y mensaje de bienvenida
 ```java
 package com.example;
 
-import net.openvoxel.server.plugin.*;
-import net.openvoxel.server.plugin.event.EventHandler;
-import net.openvoxel.server.plugin.event.Listener;
-import net.openvoxel.server.plugin.event.player.PlayerJoinEvent;
+import net.openvoxel.server.api.*;
+import net.openvoxel.server.api.event.EventHandler;
+import net.openvoxel.server.api.event.Listener;
+import net.openvoxel.server.api.event.player.PlayerJoinEvent;
 
 public final class SpawnPlugin extends Plugin implements Listener {
     private Location spawn;
