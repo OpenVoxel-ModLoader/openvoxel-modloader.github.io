@@ -1,2 +1,14 @@
 com.happyuky7.openvoxelmoding.server.api
+com.happyuky7.openvoxelmoding.server.block
+com.happyuky7.openvoxelmoding.server.boot
+com.happyuky7.openvoxelmoding.server.command
+com.happyuky7.openvoxelmoding.server.config
+com.happyuky7.openvoxelmoding.server.core
+com.happyuky7.openvoxelmoding.server.crafting
+com.happyuky7.openvoxelmoding.server.item
+com.happyuky7.openvoxelmoding.server.listener
+com.happyuky7.openvoxelmoding.server.net
 com.happyuky7.openvoxelmoding.server.permissions
+com.happyuky7.openvoxelmoding.server.player
+com.happyuky7.openvoxelmoding.server.tablist
+com.happyuky7.openvoxelmoding.server.world

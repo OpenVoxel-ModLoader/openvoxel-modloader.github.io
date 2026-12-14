@@ -1,1 +1,11 @@
 com.happyuky7.openvoxelmoding.loader
+com.happyuky7.openvoxelmoding.loader.audio
+com.happyuky7.openvoxelmoding.loader.command
+com.happyuky7.openvoxelmoding.loader.core
+com.happyuky7.openvoxelmoding.loader.cosmetics
+com.happyuky7.openvoxelmoding.loader.crafting
+com.happyuky7.openvoxelmoding.loader.gameplay
+com.happyuky7.openvoxelmoding.loader.item
+com.happyuky7.openvoxelmoding.loader.net
+com.happyuky7.openvoxelmoding.loader.ui
+com.happyuky7.openvoxelmoding.loader.world

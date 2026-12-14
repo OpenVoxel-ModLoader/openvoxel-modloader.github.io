@@ -15,12 +15,17 @@ function server(version: string, tag?: string, game: string = GAME) {
 /** File name of a download link. */
 export const fileName = (url: string) => url.substring(url.lastIndexOf('/') + 1);
 
+/** Stable links go through GitHub's "latest release", so they keep working until the file names change. */
+const stable = { version: '1.2.0', client: client('1.2.0'), server: server('1.2.0', undefined, '0.0.8-Debug'), notes: `${ORG}/ModLoader-Client/releases/tag/v1.2.0`, bootServer: true };
+export type Release = typeof stable;
+
 export const SITE = {
   org: ORG,
   game: GAME,
   launcherVersion: '0.0.8-Debug',
-  stable: { version: '1.0.0', client: client('1.0.0'), server: server('1.0.0'), notes: `${ORG}/ModLoader-Client/releases/tag/v1.0.0`, bootServer: false },
-  beta: { version: '1.2.0-pre1', client: client('1.2.0-pre1', 'v1.2.0-pre1'), server: server('1.2.0-pre1', 'v1.2.0-pre1', '0.0.8-Debug'), notes: `${ORG}/ModLoader-Client/releases/tag/v1.2.0-pre1`, bootServer: true },
+  stable,
+  /** A pre-release to offer next to the stable one, or null (no beta tab or banner). */
+  beta: null as Release | null,
   template: `${ORG}/ModLoader-ModsExamples/tree/master/mod-template`,
   examples: `${ORG}/ModLoader-ModsExamples`,
   serverExample: `${ORG}/ModLoader-Server-Example`

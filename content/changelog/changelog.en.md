@@ -6,6 +6,24 @@ order: 9
 
 # Changelog
 
+## 1.2.0 — 2026-12-14 (client + server, stable)
+
+Downloads: [client ZIP](https://github.com/OpenVoxel-ModLoader/ModLoader-Client/releases/download/v1.2.0/ModLoader-Client-v1.2.0-vgame-0.0.8.zip) · [server ZIP](https://github.com/OpenVoxel-ModLoader/ModLoader-Server/releases/download/v1.2.0/ModLoader-Server-v1.2.0-vgame-0.0.8-Debug.zip). For game **0.0.8-Debug**. Everything in 1.2.0-pre1 (below), plus:
+
+**Client**
+- Options now include the game's own settings: **Game renderer** (OpenGL / Vulkan) and **Game settings...** (key binds, volume, render distance).
+- No more crash when the game is set to Vulkan: with the ModLoader the game starts on OpenGL, and your Vulkan choice is kept for playing without mods.
+- Mobs, dropped items and the item in your hand show in first person again (they only appeared with F5).
+- `ModContext.giveItem` goes through the server's `/give` (the old client inventory no longer exists); `registerRecipe` is deprecated: add recipes on the server with `CraftingRecipes`.
+- Full [client Javadoc](javadoc/client/index.html): every package, the mod API first.
+
+**Server**
+- `CraftingRecipes` for plugins: `shaped(...)`, `remove(id)`, `ids()`; online players get new recipes right away.
+- Full [server Javadoc](javadoc/server/index.html): every package, the plugin API first.
+
+**Both**
+- The ZIPs unzip correctly on Linux (the `logs`, `mods` and `plugins` folders came out as files in 1.2.0-pre1).
+
 ## 1.2.0-pre1 — 2026-12-14 (client + server, beta)
 
 Downloads: [client ZIP](https://github.com/OpenVoxel-ModLoader/ModLoader-Client/releases/download/v1.2.0-pre1/ModLoader-Client-v1.2.0-pre1-vgame-0.0.8.zip) · [server ZIP](https://github.com/OpenVoxel-ModLoader/ModLoader-Server/releases/download/v1.2.0-pre1/ModLoader-Server-v1.2.0-pre1-vgame-0.0.8-Debug.zip). For game **0.0.8-Debug**. Update the client and the server together.

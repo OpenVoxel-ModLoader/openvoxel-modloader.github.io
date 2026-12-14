@@ -6,6 +6,24 @@ order: 9
 
 # Historial de cambios
 
+## 1.2.0 — 2026-12-14 (cliente + servidor, estable)
+
+Descargas: [ZIP del cliente](https://github.com/OpenVoxel-ModLoader/ModLoader-Client/releases/download/v1.2.0/ModLoader-Client-v1.2.0-vgame-0.0.8.zip) · [ZIP del servidor](https://github.com/OpenVoxel-ModLoader/ModLoader-Server/releases/download/v1.2.0/ModLoader-Server-v1.2.0-vgame-0.0.8-Debug.zip). Para el juego **0.0.8-Debug**. Todo lo de 1.2.0-pre1 (abajo), y además:
+
+**Cliente**
+- Las opciones incluyen los ajustes propios del juego: **Renderizador del juego** (OpenGL / Vulkan) y **Ajustes del juego...** (teclas, volumen, distancia de renderizado).
+- Ya no crashea si el juego está en Vulkan: con el ModLoader el juego arranca en OpenGL y tu elección de Vulkan se guarda para jugar sin mods.
+- Los mobs, los ítems en el suelo y el ítem en la mano vuelven a verse en primera persona (solo salían con F5).
+- `ModContext.giveItem` usa el `/give` del servidor (el inventario antiguo del cliente ya no existe); `registerRecipe` queda obsoleto: las recetas se añaden en el servidor con `CraftingRecipes`.
+- [Javadoc del cliente](javadoc/client/index.html) completo: todos los paquetes, primero la API de mods.
+
+**Servidor**
+- `CraftingRecipes` para plugins: `shaped(...)`, `remove(id)`, `ids()`; los jugadores conectados reciben las recetas nuevas al momento.
+- [Javadoc del servidor](javadoc/server/index.html) completo: todos los paquetes, primero la API de plugins.
+
+**Ambos**
+- Los ZIP se descomprimen bien en Linux (en 1.2.0-pre1 las carpetas `logs`, `mods` y `plugins` salían como archivos).
+
 ## 1.2.0-pre1 — 2026-12-14 (cliente + servidor, beta)
 
 Descargas: [ZIP del cliente](https://github.com/OpenVoxel-ModLoader/ModLoader-Client/releases/download/v1.2.0-pre1/ModLoader-Client-v1.2.0-pre1-vgame-0.0.8.zip) · [ZIP del servidor](https://github.com/OpenVoxel-ModLoader/ModLoader-Server/releases/download/v1.2.0-pre1/ModLoader-Server-v1.2.0-pre1-vgame-0.0.8-Debug.zip). Para el juego **0.0.8-Debug**. Actualiza el cliente y el servidor a la vez.

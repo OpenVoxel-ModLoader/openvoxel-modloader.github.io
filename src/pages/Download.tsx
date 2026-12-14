@@ -11,8 +11,8 @@ export default function Download() {
   const { t } = useTranslation();
   const [channel, setChannel] = useState<Channel>('stable');
   const [os, setOs] = useState<Os>(navigator.userAgent.includes('Linux') ? 'linux' : 'windows');
-  const rel = channel === 'stable' ? SITE.stable : SITE.beta;
-  const srv = channel === 'stable' ? SITE.stable : SITE.beta;
+  const rel = channel === 'beta' && SITE.beta ? SITE.beta : SITE.stable;
+  const srv = rel;
   const list = (key: string) => t(key, { returnObjects: true }) as string[];
   return (
     <div className="page">
@@ -24,14 +24,14 @@ export default function Download() {
       <div className="toolbar">
         <div className="segmented" role="tablist" aria-label={t('download.channel')}>
           <button role="tab" aria-selected={channel === 'stable'} className={channel === 'stable' ? 'on' : ''} onClick={() => setChannel('stable')}>{t('download.stable', { v: SITE.stable.version })}</button>
-          <button role="tab" aria-selected={channel === 'beta'} className={channel === 'beta' ? 'on' : ''} onClick={() => setChannel('beta')}>{t('download.beta', { v: SITE.beta.version })}</button>
+          {SITE.beta && <button role="tab" aria-selected={channel === 'beta'} className={channel === 'beta' ? 'on' : ''} onClick={() => setChannel('beta')}>{t('download.beta', { v: SITE.beta.version })}</button>}
         </div>
         <div className="segmented" role="tablist" aria-label={t('download.os')}>
           <button role="tab" aria-selected={os === 'windows'} className={os === 'windows' ? 'on' : ''} onClick={() => setOs('windows')}>Windows</button>
           <button role="tab" aria-selected={os === 'linux'} className={os === 'linux' ? 'on' : ''} onClick={() => setOs('linux')}>Linux</button>
         </div>
       </div>
-      {channel === 'beta' && <p className="notice">{t('download.betaNote')}</p>}
+      {channel === 'beta' && SITE.beta && <p className="notice">{t('download.betaNote')}</p>}
 
       <div className="dl-grid">
         <article className="dl-card">

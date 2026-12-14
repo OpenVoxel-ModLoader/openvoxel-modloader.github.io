@@ -42,7 +42,7 @@ export default function Home() {
           </div>
           <div className="badges">
             <span className="badge ok">{t('home.stable', { v: SITE.stable.version })}</span>
-            <Link to="/changelog" className="badge beta">{t('home.beta', { v: SITE.beta.version })}</Link>
+            {SITE.beta && <Link to="/changelog" className="badge beta">{t('home.beta', { v: SITE.beta.version })}</Link>}
             <span className="badge">Windows · Linux</span>
           </div>
         </div>
@@ -110,13 +110,13 @@ export default function Home() {
       <section className="page">
         <div className="beta-banner">
           <div>
-            <span className="badge beta">{t('home.betaBanner.badge')}</span>
-            <h3>{t('home.betaBanner.title', { v: SITE.beta.version })}</h3>
-            <p className="muted">{t('home.betaBanner.text')}</p>
+            <span className="badge beta">{t(SITE.beta ? 'home.betaBanner.badge' : 'home.newBanner.badge')}</span>
+            <h3>{t(SITE.beta ? 'home.betaBanner.title' : 'home.newBanner.title', { v: (SITE.beta ?? SITE.stable).version })}</h3>
+            <p className="muted">{t(SITE.beta ? 'home.betaBanner.text' : 'home.newBanner.text')}</p>
             <ul className="dots">{list('home.betaBanner.items').map((s) => <li key={s}>{s}</li>)}</ul>
           </div>
           <div className="beta-actions">
-            <a className="button" href={SITE.beta.client.zip}><IconDownload size={16} /> {t('home.betaBanner.cta')}</a>
+            <a className="button" href={(SITE.beta ?? SITE.stable).client.zip}><IconDownload size={16} /> {t(SITE.beta ? 'home.betaBanner.cta' : 'home.newBanner.cta', { v: SITE.stable.version })}</a>
             <Link className="muted small" to="/changelog">{t('home.betaBanner.notes')} →</Link>
           </div>
         </div>

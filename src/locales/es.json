@@ -76,7 +76,7 @@
     "Inventario (I), crafteo (C), cofres y camas a través del servidor",
     "Los mods de servidor también funcionan en un jugador",
     "El servidor suelta el loot de bloques y mobs",
-    "Nuevo servidor dedicado para 0.0.8-Debug y una API de plugins más grande"
+    "Servidor dedicado para 0.0.8-Debug, CraftingRecipes y Javadoc completo para plugins y mods"
   ],
   "home.betaBanner.cta": "Descargar beta",
   "home.betaBanner.notes": "Ver los cambios",
@@ -181,7 +181,7 @@
   "changelog.tag.stable": "Estable",
   "servers.eyebrow": "Para dueños de servidores",
   "servers.title": "Monta un servidor ModLoader",
-  "servers.sub": "Permisos, operadores, modos de juego, una tab list configurable y los comandos de admin que esperas, sobre el servidor dedicado oficial de OpenVoxel.",
+  "servers.sub": "Permisos, operadores, modos de juego, tab list configurable y los comandos de administración de siempre, en un servidor dedicado para el juego 0.0.8-Debug que ejecuta el propio servidor del juego.",
   "servers.download": "ZIP del servidor",
   "servers.docs": "Guía de permisos",
   "servers.f.perms.title": "Permisos y operadores",
@@ -198,11 +198,10 @@
   "servers.f.luckperms.text": "Grupos, tracks, prefijos y editor web mediante un port de LuckPerms para OpenVoxel.",
   "servers.how.title": "Primeros pasos",
   "servers.how.steps": [
-    "Descarga el ZIP del servidor y añade el jar oficial",
-    "Arráncalo y escribe op TuNombre en la consola",
+    "Descarga el ZIP del servidor y pon openvoxel-0.0.8-Debug.jar (carpeta del launcher Game/versions/0.0.8-Debug) en server/openvoxel.jar",
+    "Ejecuta start.bat o ./start.sh y escribe op TuNombre en la consola",
     "Da a todos los nodos que quieras en plugins/ModLoader/permissions.yml",
-    "Edita tablist.yml y la sección gameplay de server.properties.yml",
-    "Aplica los cambios con /perms reload"
+    "Edita tablist.yml y la sección gameplay de server.properties.yml; los plugins van en mods/"
   ],
   "servers.nodes.title": "Nodos de permiso principales",
   "servers.nodes.node": "Nodo",
@@ -264,8 +263,8 @@
   "servers.roadmap.title": "Lo próximo para servidores",
   "servers.roadmap.items": [
     "LuckPerms para OpenVoxel (grupos, tracks, editor web)",
-    "Contenido de cofres y bloques ModLoader sincronizados para todos",
-    "Bloques nativos registrados en cliente y servidor",
+    "Mobs en el servidor, compartidos por todos los jugadores",
+    "Más bloques funcionales (horno, carteles, puertas con estado)",
     "Un proxy (estilo BungeeCord/Velocity) para unir varios servidores"
   ],
   "content.javadocClient": "API de mods de cliente",
@@ -284,5 +283,9 @@
     "Ejecuta ./start.sh y escribe help en la consola"
   ],
   "download.server.contentsBoot": "El jar del servidor (arranque + plugin núcleo), start.bat / start.ps1 / start.sh, server.properties.yml y las carpetas mods, plugins, server y logs. Ejecuta el servidor del propio juego con el jar del juego sin modificar.",
-  "download.client.contentsBoot": "El jar del loader, launch.bat / launch.ps1 / launch.sh y la carpeta instance: mods, config, lang, resourcepacks, sounds, music, plugins y server (el núcleo del servidor ModLoader que usan los mundos de un jugador)."
+  "download.client.contentsBoot": "El jar del loader, launch.bat / launch.ps1 / launch.sh y la carpeta instance: mods, config, lang, resourcepacks, sounds, music, plugins y server (el núcleo del servidor ModLoader que usan los mundos de un jugador).",
+  "home.newBanner.badge": "Nuevo",
+  "home.newBanner.title": "Ya está aquí ModLoader {{v}}",
+  "home.newBanner.text": "Versión estable para el juego 0.0.8-Debug, cliente y servidor. Actualiza los dos a la vez.",
+  "home.newBanner.cta": "Descargar {{v}}"
 }

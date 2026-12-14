@@ -76,7 +76,7 @@
     "Inventory (I), crafting (C), chests and beds through the server",
     "Server mods run in singleplayer too",
     "Block and mob loot dropped by the server",
-    "New dedicated server for 0.0.8-Debug and a bigger plugin API"
+    "Dedicated server for 0.0.8-Debug, CraftingRecipes and a full Javadoc for plugins and mods"
   ],
   "home.betaBanner.cta": "Download beta",
   "home.betaBanner.notes": "Read the changelog",
@@ -181,7 +181,7 @@
   "changelog.tag.stable": "Stable",
   "servers.eyebrow": "For server owners",
   "servers.title": "Run a ModLoader server",
-  "servers.sub": "Permissions, operators, game modes, a configurable tab list and the admin commands you expect, on the official OpenVoxel dedicated server.",
+  "servers.sub": "Permissions, operators, game modes, a configurable tab list and the admin commands you expect, on a dedicated server for game 0.0.8-Debug that runs the game's own server.",
   "servers.download": "Server ZIP",
   "servers.docs": "Permissions guide",
   "servers.f.perms.title": "Permissions & operators",
@@ -198,11 +198,10 @@
   "servers.f.luckperms.text": "Groups, tracks, prefixes and a web editor through a LuckPerms port for OpenVoxel.",
   "servers.how.title": "Getting started",
   "servers.how.steps": [
-    "Download the server ZIP and add the official server jar",
-    "Start it and type op YourName in the console",
+    "Download the server ZIP and put openvoxel-0.0.8-Debug.jar (launcher folder Game/versions/0.0.8-Debug) in server/openvoxel.jar",
+    "Run start.bat or ./start.sh and type op YourName in the console",
     "Give everyone the nodes you want in plugins/ModLoader/permissions.yml",
-    "Edit tablist.yml and the gameplay section of server.properties.yml",
-    "Apply changes with /perms reload"
+    "Edit tablist.yml and the gameplay section of server.properties.yml; plugins go in mods/"
   ],
   "servers.nodes.title": "Main permission nodes",
   "servers.nodes.node": "Node",
@@ -264,8 +263,8 @@
   "servers.roadmap.title": "Coming next for servers",
   "servers.roadmap.items": [
     "LuckPerms for OpenVoxel (groups, tracks, web editor)",
-    "Synced chest contents and ModLoader blocks for everyone",
-    "Native blocks registered on client and server",
+    "Server-side mobs, shared by every player",
+    "More functional blocks (furnace, signs, doors with state)",
     "A proxy (BungeeCord/Velocity style) to link several servers"
   ],
   "content.javadocClient": "Client mod API",
@@ -284,5 +283,9 @@
     "Run ./start.sh and type help in the console"
   ],
   "download.server.contentsBoot": "The server jar (boot + core plugin), start.bat / start.ps1 / start.sh, server.properties.yml and the mods, plugins, server and logs folders. It runs the game's own server with the unmodified game jar.",
-  "download.client.contentsBoot": "The loader jar, launch.bat / launch.ps1 / launch.sh, and the instance folder: mods, config, lang, resourcepacks, sounds, music, plugins and server (the ModLoader server core used in singleplayer worlds)."
+  "download.client.contentsBoot": "The loader jar, launch.bat / launch.ps1 / launch.sh, and the instance folder: mods, config, lang, resourcepacks, sounds, music, plugins and server (the ModLoader server core used in singleplayer worlds).",
+  "home.newBanner.badge": "New",
+  "home.newBanner.title": "ModLoader {{v}} is out",
+  "home.newBanner.text": "Stable release for game 0.0.8-Debug, client and server. Update both together.",
+  "home.newBanner.cta": "Download {{v}}"
 }
