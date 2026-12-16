@@ -6,6 +6,20 @@ order: 9
 
 # Historial de cambios
 
+## 1.3.0 — 2026-12-16 (cliente + servidor, estable)
+
+Descargas: [ZIP del cliente](https://github.com/OpenVoxel-ModLoader/ModLoader-Client/releases/download/v1.3.0/ModLoader-Client-v1.3.0-vgame-0.0.9.zip) · [ZIP del servidor](https://github.com/OpenVoxel-ModLoader/ModLoader-Server/releases/download/v1.3.0/ModLoader-Server-v1.3.0-vgame-0.0.9-Debug.zip). Para el juego **0.0.9-Debug**; no funciona con la 0.0.8-Debug (ahí usa la 1.2.1).
+
+- **Los ítems tirados se ven** (vanilla y de mods), y los drops del servidor, los cofres y el ítem del cursor funcionan en la 0.0.9.
+- **Los mobs y la mano se siguen viendo** detrás del menú de pausa y de los inventarios; la mano vacía es un brazo normal.
+- **Inventarios nuevos con el estilo del juego.** Supervivencia: jugador, armadura, crafteo a mano, almacén y hotbar. Creativo: 8 pestañas, búsqueda y todos los ítems, también los de mods, más las casillas de armadura. Los corazones y el hambre se ocultan en creativo.
+- **Manejo completo con el ratón** en todos los inventarios: arrastrar para repartir, clic derecho para dividir, Shift+clic, doble clic para juntar, teclas numéricas, Q / Ctrl+Q y clic fuera para tirar. Todo lo valida el servidor.
+- **Armadura**, guardada por mundo en el servidor del ModLoader (el juego no tiene casillas de armadura).
+- **Pantalla de crafteo nueva con diseño propio**: tarjetas de receta con lo que tienes y lo que falta, categorías, búsqueda, craftear 1 / x5 / Todo, una cola corta y recetas que se descubren al recoger sus ingredientes. Los mods registran recetas con `CraftingRecipes` como antes.
+- **Protocolo ModLoader v2**: cliente y servidor negocian versión y funciones al entrar, y en servidores sin ModLoader se usan los clics nativos del juego. Mira los paquetes `net` en el Javadoc.
+- **Menús y Opciones con el estilo del juego**, por categorías.
+- Usa el nuevo SoundEngine del juego; un icono de ítem que falta ya no cierra el juego.
+
 ## 1.2.1 — 2026-12-14 (cliente + servidor, estable)
 
 Descargas: [ZIP del cliente](https://github.com/OpenVoxel-ModLoader/ModLoader-Client/releases/download/v1.2.1/ModLoader-Client-v1.2.1-vgame-0.0.8.zip) · [ZIP del servidor](https://github.com/OpenVoxel-ModLoader/ModLoader-Server/releases/download/v1.2.1/ModLoader-Server-v1.2.1-vgame-0.0.8-Debug.zip). Para la **0.0.8-Debug publicada el 2026-12-14** (la que bajan ahora los launchers). El juego se actualizó con el mismo nombre de versión y la 1.2.0 solo funciona con la de octubre.

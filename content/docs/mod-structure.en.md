@@ -26,8 +26,8 @@ Nothing is published to Maven: a mod compiles against two local jars.
 
 | Jar | Where to get it | Env var |
 |-----|-----------------|---------|
-| Game client `openvoxel-0.0.8-Debug.jar` | Downloaded by the official launcher (`Game/versions/0.0.8-Debug/`) or `https://open-voxel.net/jars/openvoxel-0.0.8-Debug.jar` | `OPENVOXEL_GAME_JAR` |
-| Loader `ModLoader-v1.0.0-vgame-0.0.8-client.jar` | ModLoader-Client releases (or `ModLoader-Client/dist` after building) | `OPENVOXEL_MODLOADER_JAR` |
+| Game client `openvoxel-0.0.9-Debug.jar` | Downloaded by the official launcher (`Game/versions/0.0.9-Debug/`) or `https://open-voxel.net/jars/openvoxel-0.0.9-Debug.jar` | `OPENVOXEL_GAME_JAR` |
+| Loader `ModLoader-v1.3.0-vgame-0.0.9-client.jar` | ModLoader-Client releases (or `ModLoader-Client/dist` after building) | `OPENVOXEL_MODLOADER_JAR` |
 
 Target Java **11** (`--release 11`): the game ships its own JRE 11.
 

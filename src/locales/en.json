@@ -25,7 +25,7 @@
   "home.paths.play.steps": [
     "Download the client ZIP",
     "Unzip it next to OpenVoxelLauncher.exe",
-    "Run launch.bat (or launch.sh) and pick 0.0.8-Debug"
+    "Run launch.bat (or launch.sh) and pick 0.0.9-Debug"
   ],
   "home.paths.play.cta": "Client ZIP",
   "home.paths.host.title": "Host a server",
@@ -71,12 +71,12 @@
   "home.betaBanner.title": "Try {{v}}",
   "home.betaBanner.text": "Pre-release for testing, client and server. It can have bugs; the stable download stays the default.",
   "home.betaBanner.items": [
-    "Works on 0.0.8-Debug",
+    "Works on 0.0.9-Debug",
     "Mod items are real game items: no more vanishing or duplicated items",
     "Inventory (I), crafting (C), chests and beds through the server",
     "Server mods run in singleplayer too",
     "Block and mob loot dropped by the server",
-    "Dedicated server for 0.0.8-Debug, CraftingRecipes and a full Javadoc for plugins and mods"
+    "Dedicated server for 0.0.9-Debug, CraftingRecipes and a full Javadoc for plugins and mods"
   ],
   "home.betaBanner.cta": "Download beta",
   "home.betaBanner.notes": "Read the changelog",
@@ -99,13 +99,13 @@
   "download.client.steps.windows": [
     "Unzip ModLoader-Client next to OpenVoxelLauncher.exe",
     "Double-click launch.bat (or run launch.ps1)",
-    "In the launcher select 0.0.8-Debug and press PLAY",
+    "In the launcher select 0.0.9-Debug and press PLAY",
     "Put mods in ModLoader-Client\\instance\\mods"
   ],
   "download.client.steps.linux": [
     "Unzip ModLoader-Client next to the launcher",
     "Run ./launch.sh (set OPENVOXEL_HOME if the launcher is elsewhere)",
-    "In the launcher select 0.0.8-Debug and press PLAY",
+    "In the launcher select 0.0.9-Debug and press PLAY",
     "Put mods in ModLoader-Client/instance/mods"
   ],
   "download.client.contents": "The loader jar, launch.bat / launch.ps1 / launch.sh, and the instance folder: mods, config, lang, resourcepacks, sounds, music.",
@@ -129,7 +129,7 @@
   "download.req.title": "Requirements",
   "download.req.items": [
     "OpenVoxel installed with the official launcher",
-    "Version 0.0.8-Debug downloaded in the launcher",
+    "Version 0.0.9-Debug downloaded in the launcher",
     "Windows 10/11 or Linux (x64)",
     "Java is bundled with the game",
     "To make mods: JDK 11 or newer"
@@ -181,7 +181,7 @@
   "changelog.tag.stable": "Stable",
   "servers.eyebrow": "For server owners",
   "servers.title": "Run a ModLoader server",
-  "servers.sub": "Permissions, operators, game modes, a configurable tab list and the admin commands you expect, on a dedicated server for game 0.0.8-Debug that runs the game's own server.",
+  "servers.sub": "Permissions, operators, game modes, a configurable tab list and the admin commands you expect, on a dedicated server for game 0.0.9-Debug that runs the game's own server.",
   "servers.download": "Server ZIP",
   "servers.docs": "Permissions guide",
   "servers.f.perms.title": "Permissions & operators",
@@ -198,7 +198,7 @@
   "servers.f.luckperms.text": "Groups, tracks, prefixes and a web editor through a LuckPerms port for OpenVoxel.",
   "servers.how.title": "Getting started",
   "servers.how.steps": [
-    "Download the server ZIP and put openvoxel-0.0.8-Debug.jar (launcher folder Game/versions/0.0.8-Debug) in server/openvoxel.jar",
+    "Download the server ZIP and put openvoxel-0.0.9-Debug.jar (launcher folder Game/versions/0.0.9-Debug) in server/openvoxel.jar",
     "Run start.bat or ./start.sh and type op YourName in the console",
     "Give everyone the nodes you want in plugins/ModLoader/permissions.yml",
     "Edit tablist.yml and the gameplay section of server.properties.yml; plugins go in mods/"
@@ -272,13 +272,13 @@
   "footer.nativeBlocks": "Native blocks",
   "download.server.stepsBoot.windows": [
     "Unzip ModLoader-Server anywhere (inside the launcher folder the game is found automatically)",
-    "Otherwise copy openvoxel-0.0.8-Debug.jar from the launcher (Game\\versions\\0.0.8-Debug) to server\\openvoxel.jar",
+    "Otherwise copy openvoxel-0.0.9-Debug.jar from the launcher (Game\\versions\\0.0.9-Debug) to server\\openvoxel.jar",
     "Put plugins in mods\\",
     "Double-click start.bat and type help in the console"
   ],
   "download.server.stepsBoot.linux": [
     "Unzip ModLoader-Server anywhere",
-    "Copy openvoxel-0.0.8-Debug.jar from the launcher (Game/versions/0.0.8-Debug) to server/openvoxel.jar",
+    "Copy openvoxel-0.0.9-Debug.jar from the launcher (Game/versions/0.0.9-Debug) to server/openvoxel.jar",
     "Put plugins in mods/",
     "Run ./start.sh and type help in the console"
   ],
@@ -286,6 +286,6 @@
   "download.client.contentsBoot": "The loader jar, launch.bat / launch.ps1 / launch.sh, and the instance folder: mods, config, lang, resourcepacks, sounds, music, plugins and server (the ModLoader server core used in singleplayer worlds).",
   "home.newBanner.badge": "New",
   "home.newBanner.title": "ModLoader {{v}} is out",
-  "home.newBanner.text": "Stable release for the 0.0.8-Debug build of December 14 (the game was updated under the same name). Client and server, update both together.",
+  "home.newBanner.text": "For game 0.0.9-Debug: visible item drops, new Survival and Creative inventories with full mouse handling, armor, a new crafting screen and menus in the game's style. Update client and server together.",
   "home.newBanner.cta": "Download {{v}}"
 }

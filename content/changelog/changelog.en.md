@@ -6,6 +6,20 @@ order: 9
 
 # Changelog
 
+## 1.3.0 — 2026-12-16 (client + server, stable)
+
+Downloads: [client ZIP](https://github.com/OpenVoxel-ModLoader/ModLoader-Client/releases/download/v1.3.0/ModLoader-Client-v1.3.0-vgame-0.0.9.zip) · [server ZIP](https://github.com/OpenVoxel-ModLoader/ModLoader-Server/releases/download/v1.3.0/ModLoader-Server-v1.3.0-vgame-0.0.9-Debug.zip). For game **0.0.9-Debug**; it does not work with 0.0.8-Debug (use 1.2.1 there).
+
+- **Dropped items are visible** (vanilla and mod items), and server drops, chests and the cursor stack work on 0.0.9.
+- **Mobs and the hand keep rendering** behind the pause menu and inventories; the empty hand is a normal arm.
+- **New inventories in the game's style.** Survival: player preview, armor, hand crafting, storage and hotbar. Creative: 8 tabs, search and every item including mod items, plus armor slots. Hearts and hunger are hidden in Creative.
+- **Full mouse handling** in every inventory: drag to spread, right-click split, shift-click quick move, double-click collect, number keys, Q / Ctrl+Q, click outside to drop. All server-authoritative.
+- **Armor**, kept per world by the ModLoader server (the game has no armor slots).
+- **New crafting screen with its own design**: recipe cards with have/need counts, categories, search, craft 1 / x5 / All, a short queue, and recipes discovered as you collect their ingredients. Mods register recipes with `CraftingRecipes` as before.
+- **ModLoader protocol v2**: client and server negotiate a version and features at join, with a fallback to the game's own slot clicks on servers without ModLoader. See the `net` packages in the Javadoc.
+- **Menus and Options in the game's style**, with categories.
+- Uses the game's new SoundEngine; a missing item icon no longer crashes the game.
+
 ## 1.2.1 — 2026-12-14 (client + server, stable)
 
 Downloads: [client ZIP](https://github.com/OpenVoxel-ModLoader/ModLoader-Client/releases/download/v1.2.1/ModLoader-Client-v1.2.1-vgame-0.0.8.zip) · [server ZIP](https://github.com/OpenVoxel-ModLoader/ModLoader-Server/releases/download/v1.2.1/ModLoader-Server-v1.2.1-vgame-0.0.8-Debug.zip). For the **0.0.8-Debug build published on 2026-12-14** (the one launchers download now). The game was updated under the same version name, and 1.2.0 only works with the October build.

@@ -1,6 +1,6 @@
 /** Release links in one place: "latest" always resolves to the newest stable release on GitHub. */
 const ORG = 'https://github.com/OpenVoxel-ModLoader';
-const GAME = '0.0.8';
+const GAME = '0.0.9';
 
 function client(version: string, tag?: string) {
   const base = tag ? `${ORG}/ModLoader-Client/releases/download/${tag}` : `${ORG}/ModLoader-Client/releases/latest/download`;
@@ -16,13 +16,13 @@ function server(version: string, tag?: string, game: string = GAME) {
 export const fileName = (url: string) => url.substring(url.lastIndexOf('/') + 1);
 
 /** Stable links go through GitHub's "latest release", so they keep working until the file names change. */
-const stable = { version: '1.2.1', client: client('1.2.1'), server: server('1.2.1', undefined, '0.0.8-Debug'), notes: `${ORG}/ModLoader-Client/releases/tag/v1.2.1`, bootServer: true };
+const stable = { version: '1.3.0', client: client('1.3.0'), server: server('1.3.0', undefined, '0.0.9-Debug'), notes: `${ORG}/ModLoader-Client/releases/tag/v1.3.0`, bootServer: true };
 export type Release = typeof stable;
 
 export const SITE = {
   org: ORG,
   game: GAME,
-  launcherVersion: '0.0.8-Debug',
+  launcherVersion: '0.0.9-Debug',
   stable,
   /** A pre-release to offer next to the stable one, or null (no beta tab or banner). */
   beta: null as Release | null,

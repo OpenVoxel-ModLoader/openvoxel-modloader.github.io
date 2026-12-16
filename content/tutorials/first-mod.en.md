@@ -56,8 +56,8 @@ and `es_es.json`:
 ## 3. Build
 
 ```
-export OPENVOXEL_GAME_JAR=.../Game/versions/0.0.8-Debug/openvoxel-0.0.8-Debug.jar
-export OPENVOXEL_MODLOADER_JAR=.../ModLoader-Client/dist/ModLoader-v1.0.0-vgame-0.0.8-client.jar
+export OPENVOXEL_GAME_JAR=.../Game/versions/0.0.9-Debug/openvoxel-0.0.9-Debug.jar
+export OPENVOXEL_MODLOADER_JAR=.../ModLoader-Client/dist/ModLoader-v1.3.0-vgame-0.0.9-client.jar
 ./build.sh            # or build.bat; or `gradle jar`
 ```
 
@@ -65,7 +65,7 @@ The jar is copied to `ModLoader-Client/instance/mods` automatically when that fo
 
 ## 4. Play
 
-Run `launch.bat` / `launch.sh`, pick **0.0.8-Debug**, enter a world, press `T` and type `/hello`.
+Run `launch.bat` / `launch.sh`, pick **0.0.9-Debug**, enter a world, press `T` and type `/hello`.
 `/chelp` lists your command with its translated description; `/lang es_es` switches language.
 
 ## Next steps

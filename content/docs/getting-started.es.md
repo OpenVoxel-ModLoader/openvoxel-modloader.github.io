@@ -10,7 +10,7 @@ order: 1
 agente Java y envuelve en memoria algunos métodos del motor.
 
 1. Pon la carpeta `ModLoader-Client` junto a `OpenVoxelLauncher.exe` (o define `OPENVOXEL_HOME`).
-2. Ejecuta `launch.bat` / `launch.ps1` (Windows) o `./launch.sh` (Linux) y elige la versión **0.0.8-Debug** en el launcher.
+2. Ejecuta `launch.bat` / `launch.ps1` (Windows) o `./launch.sh` (Linux) y elige la versión **0.0.9-Debug** en el launcher.
 3. Pon los JAR de mods en `instance/mods`.
 4. Los ajustes están en `instance/config/user-config.properties`; la skin en `config/skin.png`, la capa en `config/cape.png`.
 

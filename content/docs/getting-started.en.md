@@ -10,7 +10,7 @@ order: 1
 Java agent and wraps a few engine methods in memory.
 
 1. Put the `ModLoader-Client` folder next to `OpenVoxelLauncher.exe` (or set `OPENVOXEL_HOME`).
-2. Run `launch.bat` / `launch.ps1` (Windows) or `./launch.sh` (Linux) and pick version **0.0.8-Debug** in the launcher.
+2. Run `launch.bat` / `launch.ps1` (Windows) or `./launch.sh` (Linux) and pick version **0.0.9-Debug** in the launcher.
 3. Put mod JARs in `instance/mods`.
 4. Settings live in `instance/config/user-config.properties`; skins in `config/skin.png`, capes in `config/cape.png`.
 
